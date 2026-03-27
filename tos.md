@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last Updated: November 13th 2025**
+**Last Updated: April 1st 2026**
 
 These Terms of Service ("**Terms**") apply to your access to and use of the **Open Collective Platform**, accessible through **opencollective.com** and related domains, as well as other websites, applications, and online services (collectively, "**the Platform**" or "**the Services**"). The Platform is provided and operated by **OFi Technologies LLC** ("**OFiTech**", "**we**", "**us**", or "**our**"), a company 100% owned and controlled by **Open Finance Consortium Inc.**, a Delaware **501(c)(6)** nonprofit corporation ("**OFi Consortium**" or "**OFiCo**"). **By creating an account or otherwise accessing the Platform, you agree to these Terms. If you do not agree to these Terms, including the mandatory arbitration provision and class action waiver in Section 18 that applies to residents of the United States, do not access or use our Platform.**
 
@@ -8,19 +8,19 @@ If you have any questions about these Terms, you may contact us at [support@open
 
 ## 1. Overview of Our Platform
 
-(a) Our Platform provides a system that may be used by individuals ("Individuals"), by legal entities ("Organizations" or "Independent Collectives"), and by groups with a shared purpose ("Collectives") to create accounts and collaborate around shared financial activity.
+(a) Our Platform provides a system that may be used by individuals ("Individuals"), by legal entities ("Organizations"), and by groups with a shared purpose ("Collectives") to create accounts and collaborate around shared financial activity.
 
-Individuals, and Organizations (and Independent Collectives) can participate directly on the Platform, for example by contributing funds to Collectives or by submitting and receiving payment for expenses. Collectives use a Host to collect and disburse funds that support their activities.
+Individuals and Organizations can participate directly on the Platform, for example by contributing funds to Collectives or by submitting and receiving payment for expenses. Collectives use a Host to collect and disburse funds that support their activities.
 
-The goal of the Platform is to promote transparency and make it easier to track incoming and outgoing funds for the benefit of Individuals, Collectives, and Organizations (and Independent Collectives).
+The goal of the Platform is to promote transparency and make it easier to track incoming and outgoing funds for the benefit of Individuals, Collectives, and Organizations.
 
-Below is a list of the main roles that may be associated with each Collective, Organization (and Independent Collective):
+Below is a list of the main roles that may be associated with each Collective and Organization:
 
 - **"Host"** - an Organization that receives and holds funds contributed by Financial Contributors via the Platform on behalf of one or more Collectives. Hosts may also be referred to as "Fiscal Hosts". Additional terms for Hosts are included in Section 7 below.
 
 - **"Contributor"** - a Contributor is an individual or entity that participates in the Collective in some way, such as by acting as a Collective Admin, Financial Contributor, or Expense Submitter, or by participating in any other way.
 
-- **"Admin"** - an Admin is a Contributor that has administrator responsibilities for a Collective or an Organization (or an Independent Collective), including editing its content and the ability to approve expense payments associated with the Collective or Organization (or Independent Collective). Additional terms for Collective Admins are included in Section 5 below.
+- **"Admin"** - an Admin is a Contributor that has administrator responsibilities for a Collective or an Organization, including editing its content and the ability to approve expense payments associated with the Collective or Organization. Additional terms for Collective Admins are included in Section 5 below.
 
 - **"Financial Contributor"** - a Financial Contributor is a Contributor that uses the Platform to contribute funds to a Host that are intended to support a particular Collective. Additional terms for Financial Contributors are included in Section 4 below.
 
@@ -50,7 +50,7 @@ This Section applies to you if you use the Platform as a Financial Contributor.
 
 (a) **Responsibility.** Before committing to make any contribution via the Platform, each Financial Contributor must (i) read the full description of the Collective and its mission, and (ii) review the criteria and process requirements specified by the Collective and its Host (if any) for receiving expense payments. By contributing to the Host for designation to a Collective, you agree to look solely to the applicable Contributors or Host of the applicable Collective to resolve any questions or disputes regarding contributions or expected payments.
 
-(b) **Contributions.** Each contribution you make is paid directly to an Organization (or Independent Collective) that receives and holds funds. When a contribution is intended for a Collective, it is received and held by the Organization acting as its Host and must be used (less any applicable fees) in support of the designated Collective. When a contribution is intended for an Organization (or Independent Collective), it is held and used in accordance with that Organization’s stated purpose and terms.
+(b) **Contributions.** Each contribution you make is paid directly to an Organization that receives and holds funds. When a contribution is intended for a Collective, it is received and held by the Organization acting as its Host and must be used (less any applicable fees) in support of the designated Collective. When a contribution is intended for an Organization, it is held and used in accordance with that Organization’s stated purpose and terms.
 
 When making a contribution, you may be offered the option to include a voluntary Platform Tip to support the operation of the Platform, as described in Section 9(a).
 
