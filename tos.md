@@ -81,7 +81,7 @@ This Section applies to you if you use the Platform as a Collective Admin.
 
 This Section applies to you if you use the Platform as a Host.
 
-(a) **Set-Up.** Any person or entity seeking to serve as Host for a Collective must be approved via the Platform. Hosts must remit any Platform Tips collected through the Platform to OFiTech as described in Section 9(a). Hosts are also subject to the plan terms and usage allowances described in Section 9(e).
+(a) **Set-Up.** Any person or entity seeking to serve as Host for a Collective must be approved via the Platform. Hosts must remit any Platform Tips collected through the Platform to OFiTech as described in Section 9(a). Organizations acting as Hosts are also subject to the plan terms and usage allowances described in Section 9(e).
 
 (b) **Contributions.** You agree to accept contributions of funds from Financial Contributors for designation to a specific Collective ("**Collective Funds**"). You must take accounting measures to segregate Collective Funds from your other funds, and maintain and use the Collective Funds solely for the benefit of the designated Collective and in accordance with these Terms. The Platform is designed to assist you in satisfying these responsibilities, by enabling you to export the global ledger and helping you to track the budget of each Collective to determine whether the Collective is operating as intended.
 
@@ -109,13 +109,23 @@ The Host is responsible for remitting Platform Tips to OFiTech (or its affiliate
 a. automatically through the payment processor’s integrated "application fee" mechanism (for example, Stripe); or
 b. periodically through invoicing or reconciliation when automatic transfer is not available.
 
-In cases where Platform Tips where not enabled or available for a Contribution, OFiTech may apply a Platform Fee charged to the Host (as defined in Section 9(e)).
+In cases where Platform Tips are not enabled or available for a Contribution, OFiTech may apply a Crowdfunding Fee of 5% charged to the Host.
 
 (c) **Payment Processor Fees**. If you use a Payment Processor (as defined in Section 1(b)) to collect contributions or disburse expense payments, that third-party service may charge additional fees ("Payment Processor Fees"). These fees are charged directly by the Payment Processor, and OFiTech is not responsible for them or for any actions, omissions, or errors by the Payment Processor.
 
 (d) **Taxes.** It is the Host’s responsibility to determine what, if any taxes apply to collection of contributions and disbursement of expense payments, including, for example, sales, use, value added, and similar taxes. It is also the Host’s responsibility to withhold, collect, report and remit the correct taxes to the appropriate tax authorities. OFiTech is not responsible for withholding, collecting, reporting, or remitting any sales, use, value added, or similar tax arising from any transaction completed via the Platform.
 
-(e) **Platform Fees.** For Contribution not subject to Platform Tips, the Platform applies a 15% "Platform Share (or "Host Fee Share"). If your Host Fee is 10% and your Collectives bring in $1,000, the Host gets $100 and $15 (15%) is the "Platform Share".
+(e) **Organization Plans.** OFi Technologies provides a range of plans for Organizations using the Platform.
+
+Organization pricing is based on two factors: the features needed and the volume of activity managed on the Platform. Each plan has two parts: a tier (Discover, Basic, or Pro) based on the features needed, and a package within that tier based on the amount of monthly activity. Activity is measured by the number of Active Collectives or Funds managed during the month and the number of Expenses paid through the Platform in the same period. A Collective or Fund is considered "Active" if it has at least one financial transaction in the month.
+
+The Discover Plan is the base plan available to all Organizations. It includes a free allowance of up to one Active Collective and ten Paid Expenses per billing period. Additional usage beyond these included amounts is billed at the applicable per-unit rates.
+
+Paid plans, such as Basic and Pro, provide higher included allowances and access to additional features. The scope, allowances, and pricing of these plans are published separately and may be updated from time to time.
+
+Organizations are billed monthly at the end of each calendar billing period for any plan fees and usage-based charges. Payment may be processed automatically through the designated payment processor or by invoice, as determined by OFiTech. Payment is due upon receipt unless otherwise specified in writing.
+
+Organization Plans are separate from and in addition to any Host Fees or Platform Tips described elsewhere in these Terms.
 
 ## 10. User Content
 
