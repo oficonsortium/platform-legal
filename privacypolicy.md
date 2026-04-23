@@ -8,14 +8,11 @@ We may change this Privacy Policy from time to time. If we make changes, we will
 
 ## Data Controller
 
-**OFiTech** is the data controller of your personal information. We are responsible for, and determine how your personal data is processed. If you have any questions about this Privacy Policy or how we handle your personal data, please contact our Data Protection Officer at info@opencollective.com.
+**OFiTech** is the data controller of your personal information. We are responsible for, and determine how your personal data is processed. If you have any questions about this Privacy Policy or how we handle your personal data, please contact our Data Protection Officer at <a href="mailto:dpo@ofitechnologies.com">dpo@ofitechnologies.com</a>.
 
 ## EU Representative
 
-For individuals located in the European Union, OFi Technologies LLC ("OFiTech") has designated the following representative in the Union under Article 27 GDPR for matters related to the processing of personal data under this Privacy Policy:
-
-François Hodierne
-privacy@oficonsortium.org
+For individuals located in the European Union, OFi Technologies LLC ("OFiTech") has designated the following representative in the Union under Article 27 GDPR for matters related to the processing of personal data under this Privacy Policy: François Hodierne, <a href="mailto:eu-rep@ofitechnologies.com">eu-rep@ofitechnologies.com</a>.
 
 You may contact our EU Representative, in addition to contacting OFiTech directly, on matters related to the processing of your personal data under the GDPR.
 
@@ -143,7 +140,7 @@ By accessing or using the Services or otherwise providing information to us, you
 
 ### Account Information
 
-You may update the profile information you provide by logging into your online account. You may also request that we delete your account by contacting us at info@opencollective.com.
+You may update the profile information you provide by logging into your online account. You may also request that we delete your account by contacting us at <a href="mailto:info@opencollective.com">info@opencollective.com</a>.
 
 ### Cookies
 
@@ -163,7 +160,7 @@ We do not use automated decision-making processes that would produce legal effec
 
 ## Children's Privacy
 
-Our Services are not directed to children under the age of 18. We do not knowingly collect personal information from children under 18. If you are under 18, please do not provide any personal information to us. If you believe that a child under the age of 18 has provided us with personal information, please contact us at info@opencollective.com.
+Our Services are not directed to children under the age of 18. We do not knowingly collect personal information from children under 18. If you are under 18, please do not provide any personal information to us. If you believe that a child under the age of 18 has provided us with personal information, please contact us at <a href="mailto:info@opencollective.com">info@opencollective.com</a>.
 
 ## Changes to This Privacy Policy
 
@@ -175,4 +172,5 @@ If you have any questions about this Privacy Policy, or to exercise your rights 
 
 - Email: <a href="mailto:info@opencollective.com">info@opencollective.com</a>
 - Mail: OFi Technologies LLC, 440 N Barranca Ave #3489, Covina, CA 91723, USA
-- EU Representative: François Hodierne, <a href="mailto:privacy@oficonsortium.org">privacy@oficonsortium.org</a>
+- Data Protection Officer: Benjamin Piouffle, <a href="mailto:dpo@ofitechnologies.com">dpo@ofitechnologies.com</a>
+- EU Representative: François Hodierne, <a href="mailto:eu-rep@ofitechnologies.com">eu-rep@ofitechnologies.com</a>
