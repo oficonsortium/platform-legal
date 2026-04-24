@@ -121,7 +121,7 @@ Organization pricing is based on two factors: the features needed and the volume
 
 The Discover Plan is the base plan available to all Organizations. It includes a free allowance of up to one Active Collective and ten Paid Expenses per billing period. Additional usage beyond these included amounts is billed at the applicable per-unit rates.
 
-Paid plans, such as Basic and Pro, provide higher included allowances and access to additional features. The scope, allowances, and pricing of these plans are published separately and may be updated from time to time.
+Paid plans, such as Basic and Pro, provide higher included allowances and access to additional features. The current scope, allowances, and pricing of all Organization Plans are published on our [Pricing page](https://opencollective.com/pricing) and may be updated from time to time.
 
 Organizations are billed monthly at the end of each calendar billing period for any plan fees and usage-based charges. Payment may be processed automatically through the designated payment processor or by invoice, as determined by OFiTech. Payment is due upon receipt unless otherwise specified in writing.
 
