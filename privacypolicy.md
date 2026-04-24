@@ -8,11 +8,11 @@ We may change this Privacy Policy from time to time. If we make changes, we will
 
 ## Data Controller
 
-**OFiTech** is the data controller of your personal information. We are responsible for, and determine how your personal data is processed. If you have any questions about this Privacy Policy or how we handle your personal data, please contact our Data Protection Officer at <a href="mailto:dpo@ofitechnologies.com">dpo@ofitechnologies.com</a>.
+**OFiTech** is the data controller of your personal information. We are responsible for, and determine how your personal data is processed. If you have any questions about this Privacy Policy or how we handle your personal data, please contact our Data Protection Officer at <a href="mailto:dpo@oficonsortium.org">dpo@oficonsortium.org</a>.
 
 ## EU Representative
 
-For individuals located in the European Union, OFi Technologies LLC ("OFiTech") has designated the following representative in the Union under Article 27 GDPR for matters related to the processing of personal data under this Privacy Policy: François Hodierne, <a href="mailto:eu-rep@ofitechnologies.com">eu-rep@ofitechnologies.com</a>.
+For individuals located in the European Union, OFi Technologies LLC ("OFiTech") has designated the following representative in the Union under Article 27 GDPR for matters related to the processing of personal data under this Privacy Policy: François Hodierne, <a href="mailto:eu-rep@oficonsortium.org">eu-rep@oficonsortium.org</a>.
 
 You may contact our EU Representative, in addition to contacting OFiTech directly, on matters related to the processing of your personal data under the GDPR.
 
@@ -172,5 +172,5 @@ If you have any questions about this Privacy Policy, or to exercise your rights 
 
 - Email: <a href="mailto:info@opencollective.com">info@opencollective.com</a>
 - Mail: OFi Technologies LLC, 440 N Barranca Ave #3489, Covina, CA 91723, USA
-- Data Protection Officer: Benjamin Piouffle, <a href="mailto:dpo@ofitechnologies.com">dpo@ofitechnologies.com</a>
-- EU Representative: François Hodierne, <a href="mailto:eu-rep@ofitechnologies.com">eu-rep@ofitechnologies.com</a>
+- Data Protection Officer: Benjamin Piouffle, <a href="mailto:dpo@oficonsortium.org">dpo@oficonsortium.org</a>
+- EU Representative: François Hodierne, <a href="mailto:eu-rep@oficonsortium.org">eu-rep@oficonsortium.org</a>
