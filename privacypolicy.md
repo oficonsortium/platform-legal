@@ -133,7 +133,7 @@ If **OFiTech** becomes aware of a personal data breach that is likely to result 
 
 Our notifications will include, to the extent known at the time, the nature of the breach, the categories and approximate number of affected individuals and records, the likely consequences, and the measures we have taken or propose to take to address the breach.
 
-If the breach does not pose such a risk, we may record it internally without notifying individuals, in line with our legal obligations.
+We keep an internal record of all personal data breaches, as required by applicable law. If a breach is unlikely to result in a risk to your rights and freedoms, we may not notify the supervisory authority or affected individuals.
 
 ## International Data Transfers
 
